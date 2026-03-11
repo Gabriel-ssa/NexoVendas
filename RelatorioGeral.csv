@@ -1,0 +1,4 @@
+ID Venda;Data;Cliente;Produto;Qtd;Subtotal;Total da Venda
+5;11/03/2026 18:54:05;Gabriel;Telefone;2;3000,00;3000,00
+6;11/03/2026 19:12:59;Cleber;Mouse;2;90,00;1590,00
+6;11/03/2026 19:12:59;Cleber;Celular ;1;1500,00;1590,00
